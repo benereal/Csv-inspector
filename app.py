@@ -3,8 +3,8 @@ import pandas as pd
 import os
 
 st.set_page_config(page_title="CSV Inspector", layout="wide")
-st.title("🚀 Robust CSV Inspector")
-st.markdown("Upload any CSV and get instant professional analysis")
+st.title("🚀 Benjamin's CSV Inspector")
+st.markdown("Upload any CSV and get instant analysis")
 
 uploaded_file = st.file_uploader("Choose a CSV file", type="csv")
 
